@@ -1,0 +1,11 @@
+@extends('layouts.admin')
+
+@section('content')
+
+<div class="p-8">
+    <h1 class="text-3xl font-bold">
+        Dashboard
+    </h1>
+</div>
+
+@endsection
