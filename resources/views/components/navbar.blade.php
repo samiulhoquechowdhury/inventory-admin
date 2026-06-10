@@ -1,6 +1,6 @@
-<nav class="bg-white border-b h-16 flex items-center justify-between px-6">
+<nav class="bg-white shadow px-6 h-16 flex items-center justify-between">
 
-    <h2 class="font-semibold">
+    <h2 class="font-semibold text-lg">
         Dashboard
     </h2>
 
@@ -10,11 +10,13 @@
             {{ auth()->user()->name }}
         </span>
 
-        <form method="POST" action="{{ route('logout') }}">
+        <form method="POST"
+              action="{{ route('logout') }}">
             @csrf
 
             <button
-                class="bg-red-500 text-white px-3 py-2 rounded">
+                type="submit"
+                class="bg-red-500 text-white px-4 py-2 rounded">
                 Logout
             </button>
         </form>
